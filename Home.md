@@ -25,6 +25,8 @@ These are just a smattering of interesting datasets I came across.  The names gi
 
 Adding any these to a map _should_ be as easy as replacing an existing URL on the tellmewherei.live map and reloading.  Depending on what you're drawing on the map, your code will probably have to be cognizant of what geometry type the data is.  Fortunately (at least with ArcGIS), the layer itself contains a `Geometry Type` field that will be one of `esriGeometryPoint `, `esriGeometryPolyline `, or `esriGeometryPolygon `.  There may be more but this is 99.9% of what you'll run across.  
 
+This is by no means the entire list of datasets, there are literally hundreds available in Delaware.  
+
 | Description | Granularity | URL |
 | ----------- | ----------- | --- |
 | Baseball Fields | state | https://firstmap.delaware.gov/arcgis/rest/services/Society/DE_Baseball_Fields/MapServer/0 |
@@ -44,3 +46,5 @@ Adding any these to a map _should_ be as easy as replacing an existing URL on th
 | Animal Problems | city | https://services.arcgis.com/nQgBxn6WXyRCKVUz/ArcGIS/rest/services/AnimalProblemReports/FeatureServer/0 |
 | Crime Data by type | city | https://services.arcgis.com/nQgBxn6WXyRCKVUz/ArcGIS/rest/services/CrimeMap/FeatureServer |
 | Newark Polling Places | city | https://services.arcgis.com/nQgBxn6WXyRCKVUz/ArcGIS/rest/services/ElectionPollingPlaces/FeatureServer/0 | 
+| Trees of Wilmington | city |h ttps://citypermit.wilmingtonde.gov/arcgis/rest/services/AGS_GIS_PORTAL/TREES/MapServer |
+| Water Quality | city | https://citypermit.wilmingtonde.gov/arcgis/rest/services/AGS_GIS_PORTAL/WATER_QUALITY/MapServer |
