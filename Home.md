@@ -1,0 +1,42 @@
+Welcome to the tellmewherei.live wiki!
+
+This should probably be broken up in the future to a new page, but here are some thoughts I had on what data would be useful.  
+
+## Data Sources
+
+Here are all the known data sources at the city, county, and state levels: 
+
+| Government | Server | Type |
+|-----|-----|-----|
+| City of Wilmington | https://citypermit.wilmingtonde.gov/arcgis/rest/services/ | ArcGIS |
+| City of Newark | https://services.arcgis.com/nQgBxn6WXyRCKVUz/arcgis/rest/services/ | ArcGIS |
+| City of Dover | https://gis.dover.de.us/arcgis/rest/services/ | ArcGIS |
+| New Castle County | https://gis.nccde.org/agsserver/rest/services/ | ArcGIS |
+| Kent County | http://co.kent.de.us/arcgis/rest/services/ | ArcGIS |
+| Sussex County | https://maps.sussexcountyde.gov/gis/rest/services/ | ArcGIS |
+| Statewide | https://firstmap.delaware.gov/arcgis/rest/services/ | ArcGIS |
+| Statewide | https://data.delaware.gov/ | Socrata
+
+The ArcGIS interface is meant more GIS administrators so unfortunately it isn't the most user-friendly experience on the planet, so you have to poke around a bit and guess if all else fails.   
+
+## Interesting Datasets
+
+| Description | Granularity | URL |
+| ----------- | ----------- | --- |
+| Baseball Fields | state | https://firstmap.delaware.gov/arcgis/rest/services/Society/DE_Baseball_Fields/MapServer/0 |
+| Libraries | state | https://firstmap.delaware.gov/arcgis/rest/services/Society/DE_Libraries/MapServer/0 |
+| Historic Markers | state | https://firstmap.delaware.gov/arcgis/rest/services/Society/DE_HistoricMarkers/MapServer/0 |
+| Business Licenses | state | https://firstmap.delaware.gov/arcgis/rest/services/Society/DE_Business_Licenses/MapServer/0 |
+| Child-care facilities | state | https://firstmap.delaware.gov/arcgis/rest/services/Society/DE_ChildCareCenters/MapServer/0 | 
+| Schools (private and public) | state | https://firstmap.delaware.gov/arcgis/rest/services/Society/DE_Schools/MapServer |
+| Outdoor Recreation Areas | state | https://firstmap.delaware.gov/arcgis/rest/services/Society/DE_OutdoorRecreation/MapServer/0 |
+| Speed Limits | state | https://firstmap.delaware.gov/arcgis/rest/services/Transportation/DE_Speed_Limits/MapServer/0 | 
+| Election Districts | state | https://firstmap.delaware.gov/arcgis/rest/services/Boundaries/DE_Election_Boundaries/MapServer/0 |
+| Zip Code Boundaries | county | https://gis.nccde.org/agsserver/rest/services/BaseMaps/Political/MapServer/4 |
+| State Representatives | county | https://gis.nccde.org/agsserver/rest/services/BaseMaps/Political/MapServer/2 |
+| Airport Zones | county | https://gis.nccde.org/agsserver/rest/services/BaseMaps/LandUse/MapServer/8 |
+| Property Sales | county | https://gis.nccde.org/agsserver/rest/services/BaseMaps/PropertySales/MapServer |
+| Permits | county | https://gis.nccde.org/agsserver/rest/services/CustomMaps/Permits/MapServer |
+| Animal Problems | city | https://services.arcgis.com/nQgBxn6WXyRCKVUz/ArcGIS/rest/services/AnimalProblemReports/FeatureServer/0 |
+| Crime Data by type | city | https://services.arcgis.com/nQgBxn6WXyRCKVUz/ArcGIS/rest/services/CrimeMap/FeatureServer |
+| Newark Polling Places | city | https://services.arcgis.com/nQgBxn6WXyRCKVUz/ArcGIS/rest/services/ElectionPollingPlaces/FeatureServer/0 | 
