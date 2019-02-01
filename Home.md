@@ -58,3 +58,11 @@ This is by no means the entire list of datasets, there are literally hundreds av
 | Newark Polling Places | city | https://services.arcgis.com/nQgBxn6WXyRCKVUz/ArcGIS/rest/services/ElectionPollingPlaces/FeatureServer/0 | 
 | Trees of Wilmington | city |h ttps://citypermit.wilmingtonde.gov/arcgis/rest/services/AGS_GIS_PORTAL/TREES/MapServer |
 | Water Quality | city | https://citypermit.wilmingtonde.gov/arcgis/rest/services/AGS_GIS_PORTAL/WATER_QUALITY/MapServer |
+
+## People Involved
+
+Feel free to add yourself and expertise here.
+
+| Name | Github Username | Location | Expertise |
+| ---- | --------------- | -------- | --------- |
+| Stephen Hess | [trescube](https://github.com/trescube) | Wilmington | I know practically nothing about UI work but am adept at mapping and middleware/backend (though definitely not an expert) | 
