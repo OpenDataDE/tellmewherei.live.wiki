@@ -59,10 +59,12 @@ This is by no means the entire list of datasets, there are literally hundreds av
 | Trees of Wilmington | city |h ttps://citypermit.wilmingtonde.gov/arcgis/rest/services/AGS_GIS_PORTAL/TREES/MapServer |
 | Water Quality | city | https://citypermit.wilmingtonde.gov/arcgis/rest/services/AGS_GIS_PORTAL/WATER_QUALITY/MapServer |
 
+Feel free to add to the above list with any interesting datasets you encounter.  
+
 ## People Involved
 
 Feel free to add yourself and expertise here.  If you're looking to get involved, feel free to reach out to a person on the list that can likely help based on what you'd like to help with.  
 
 | Name | Github Username | Location | Expertise |
 | ---- | --------------- | -------- | --------- |
-| Stephen Hess | [trescube](https://github.com/trescube) | Wilmington | I know practically nothing about UI work but am adept at mapping and middleware/backend (though definitely not an expert) | 
+| Stephen Hess | [trescube](https://github.com/trescube) | Wilmington | I know practically nothing about UI work but am adept at mapping and middleware/backend (though definitely not an expert).  I work for Esri (which makes ArcGIS) and can answer ArcGIS-related questions, but I know nothing about Socrata. | 
