@@ -61,7 +61,7 @@ This is by no means the entire list of datasets, there are literally hundreds av
 
 ## People Involved
 
-Feel free to add yourself and expertise here.
+Feel free to add yourself and expertise here.  If you're looking to get involved, feel free to reach out to a person on the list that can likely help based on what you'd like to help with.  
 
 | Name | Github Username | Location | Expertise |
 | ---- | --------------- | -------- | --------- |
