@@ -21,6 +21,10 @@ The ArcGIS interface is meant more GIS administrators so unfortunately it isn't 
 
 ## Interesting Datasets
 
+These are just a smattering of interesting datasets I came across.  The names give a pretty good idea of what the data is and, depending on the thoughtfulness of the GIS admin, the layer itself might contain descriptions for fields if not evident by sight.  
+
+Adding any these to a map _should_ be as easy as replacing an existing URL on the tellmewherei.live map and reloading.  Depending on what you're drawing on the map, your code will probably have to be cognizant of what geometry type the data is.  Fortunately (at least with ArcGIS), the layer itself contains a `Geometry Type` field that will be one of `esriGeometryPoint `, `esriGeometryPolyline `, or `esriGeometryPolygon `.  There may be more but this is 99.9% of what you'll run across.  
+
 | Description | Granularity | URL |
 | ----------- | ----------- | --- |
 | Baseball Fields | state | https://firstmap.delaware.gov/arcgis/rest/services/Society/DE_Baseball_Fields/MapServer/0 |
