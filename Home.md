@@ -67,4 +67,4 @@ Feel free to add yourself and expertise here.  If you're looking to get involved
 
 | Name | Github Username | Location | Expertise |
 | ---- | --------------- | -------- | --------- |
-| Stephen Hess | [trescube](https://github.com/trescube) | Wilmington | I know practically nothing about UI work but am adept at mapping and middleware/backend (though definitely not an expert).  I work for Esri (which makes ArcGIS) and can answer ArcGIS-related questions, but I know nothing about Socrata. | 
+| Stephen Hess | [trescube](https://github.com/trescube) | Wilmington | I know practically nothing about UI work but am adept at mapping and middleware/backend (though definitely not an expert).  I work for [Esri](https://dc.esri.com/) (which makes ArcGIS) and can answer ArcGIS-related questions, but I know nothing about Socrata. | 
