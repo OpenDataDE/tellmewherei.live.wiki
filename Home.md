@@ -2,6 +2,16 @@ Welcome to the tellmewherei.live wiki!
 
 This should probably be broken up in the future to a new page, but here are some thoughts I had on what data would be useful.  
 
+## Introduction
+
+This site is meant to provide a clearing house of all data someone might find useful and should ideally target 3 levels of people:
+
+- People looking to move to Delaware who are interested in the basics: where are the schools, where are the parks, and commute times.  Basically anything that drives where one would want to live.  
+- People who have just moved in a house or apartment that are looking for: where are the libraries, recreation areas, and museums.  These are people who are looking to enhance their quality of life and potentially get involved.  
+- People who have lived in Delaware for a year or longer that are looking to get even more involved in their communities, engaging in things such as coastal zone cleanup, volunteering as a docent in a museum, and civic engagement like targeting high crime areas or dangerous intersections (also known as Vision Zero).  These are people who may now be empty nesters with suddenly large amounts of spare time and want to give back.  
+
+With this much data available presentation in a clear and concise way will be paramount, so if you're looking to help out, consider this a learning opportunity in not only front-end code but mapping technologies as well. 
+
 ## Data Sources
 
 Here are all the known data sources at the city, county, and state levels: 
